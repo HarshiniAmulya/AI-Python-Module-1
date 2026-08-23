@@ -1,0 +1,175 @@
+AI & PYTHON — MODULE 1
+Learning Notes
+
+DAY 1 — INTRODUCTION TO AI
+================================
+
+What is Artificial Intelligence?
+AI is a field of computer science focused on building systems that can perform tasks that normally require human-like intelligence.
+
+What is Machine Learning?
+ML is a subset of AI in which computers learn patterns from data and use those patterns to make predictions or decisions.
+
+Types of ML:
+1. Supervised Learning — learns from labelled data.
+2. Unsupervised Learning — discovers patterns in unlabelled data.
+3. Reinforcement Learning — learns through rewards and penalties.
+
+Deep Learning:
+A subset of ML using neural networks with multiple layers.
+
+AI vs ML vs Deep Learning:
+AI is the broad field.
+ML is a subset of AI.
+Deep Learning is a subset of ML.
+
+Neural Networks:
+Computational models arranged in layers: input → hidden layers → output.
+
+Key Takeaways:
+- AI is the broadest concept.
+- ML is a subset of AI.
+- Deep Learning is a subset of ML.
+
+
+DAY 2 — REAL-WORLD AI APPLICATIONS
+===================================
+
+AI in Healthcare:
+Medical image analysis, disease-risk prediction, patient monitoring and drug discovery.
+
+AI in Education:
+Personalized learning, AI tutoring, automatic feedback and learning analytics.
+
+AI in Banking and Finance:
+Fraud detection, transaction monitoring, credit-risk assessment and chatbots.
+
+AI in Cybersecurity:
+Unusual activity detection, malware detection, phishing detection and threat detection.
+
+AI in Agriculture:
+Crop disease detection, crop monitoring, yield prediction, pest detection and smart irrigation.
+
+AI in Transportation:
+Driver assistance, autonomous vehicles, traffic prediction and route optimization.
+
+Recommendation Systems:
+Used by platforms such as video, music and shopping services to predict content or products a user may like.
+
+Robotics:
+AI helps robots recognize objects, navigate and make decisions.
+
+Generative AI:
+AI that creates new content such as text, images, audio, video or code.
+
+Computer Vision:
+AI field focused on interpreting images and videos.
+
+NLP:
+Natural Language Processing enables computers to work with human language.
+
+
+DAY 3 — PYTHON FUNDAMENTALS
+============================
+
+What is Python?
+Python is a high-level general-purpose programming language widely used in AI, ML, data science, automation and software development.
+
+print():
+Used to display information.
+
+Variables:
+Store values such as strings, integers, floats and booleans.
+
+Basic data types:
+- str
+- int
+- float
+- bool
+
+Input:
+input() accepts user input. Numeric input can be converted using int() or float().
+
+Operators:
+Arithmetic: +, -, *, /, %, **, //
+Comparison: ==, !=, >, <, >=, <=
+
+Conditions:
+if, elif and else are used for decision making.
+
+Loops:
+for repeats over a sequence/range.
+while repeats while a condition is true.
+
+Important:
+Python uses indentation to define blocks of code.
+
+
+DAY 4 — PYTHON DATA STRUCTURES & FUNCTIONS
+============================================
+
+Lists:
+Ordered and changeable collections.
+
+Example:
+fruits = ["apple", "banana", "mango"]
+
+Common methods:
+append(), remove(), pop(), sort(), len()
+
+Tuples:
+Ordered collections that are generally immutable.
+
+Example:
+coordinates = (10, 20)
+
+Dictionaries:
+Store key-value pairs.
+
+Example:
+student = {"name": "Harshini", "age": 19}
+
+Sets:
+Store unique values.
+
+Example:
+numbers = {1, 2, 3}
+
+Strings:
+Sequences of characters. Useful methods include upper(), lower(), replace() and len().
+
+Functions:
+Reusable blocks of code.
+
+Example:
+def greet():
+    print("Hello!")
+
+Parameters:
+Allow functions to receive data.
+
+Return values:
+A function can send a result back using return.
+
+Example:
+def add(a, b):
+    return a + b
+
+Why functions are useful:
+- Reduce repeated code
+- Improve readability
+- Make code reusable
+- Make programs easier to test
+
+
+MODULE 1 FINAL TAKEAWAYS
+=========================
+
+1. AI is the broad concept of creating intelligent systems.
+2. ML is a subset of AI that learns from data.
+3. Deep Learning is a subset of ML using multi-layer neural networks.
+4. AI is used in many real-world fields.
+5. Python is a major programming language for AI and ML.
+6. Python fundamentals include variables, data types, conditions and loops.
+7. Python data structures include lists, tuples, dictionaries and sets.
+8. Functions make code reusable.
